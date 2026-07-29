@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+
+# Entorno local Streamlit
+.streamlit/secrets.toml
+
+# Archivos de datos de prueba o exportados
+*.csv
